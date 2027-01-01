@@ -7,3 +7,5 @@ http://usa3.fastcast4u.com:1932/stream?type=http&nocache=4
 https://usa3.fastcast4u.com/proxy/autoestimalove/stream
 #EXTINF:-1 tvg-name="Rádio Autoestima Relax" tvg-logo="https://cdn.onlineradiobox.com/img/fblogo/4/159264.v3.png",Rádio Autoestima Relax
 https://usa3.fastcast4u.com/proxy/autoestimarelax/stream
+#EXTINF:-1 tvg-name="Rádio Love Songs" tvg-logo="https://voxhdstore.com.br/uploads/logo_20250118_051032.png",Rádio Love Songs
+http://stm2.voxhd.com.br:7236/;
