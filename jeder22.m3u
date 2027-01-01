@@ -5,3 +5,5 @@ https://usa16.fastcast4u.com/proxy/jeder22?mp=/1
 http://usa3.fastcast4u.com:1932/stream?type=http&nocache=4
 #EXTINF:-1 tvg-name="Rádio Autoestima Love" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/761/autoestima-love.d7c69aa9.png",Rádio Autoestima Love
 https://usa3.fastcast4u.com/proxy/autoestimalove/stream
+#EXTINF:-1 tvg-name="Rádio Autoestima Relax" tvg-logo="https://cdn.onlineradiobox.com/img/fblogo/4/159264.v3.png",Rádio Autoestima Relax
+https://usa3.fastcast4u.com/proxy/autoestimarelax/stream
