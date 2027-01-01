@@ -1,3 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="Rádio Autoestima JD33" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/719/autoestima-jd33.2b51f3ed.jpg",Rádio Autoestima JD33
 https://usa16.fastcast4u.com/proxy/jeder22?mp=/1
+#EXTINF:-1 tvg-name="Rádio Top Pop Web Rádio" tvg-logo="https://img.radios.com.br/radio/xl/radio289132_1782481286.png",Rádio Top Pop Web Rádio
+http://usa3.fastcast4u.com:1932/stream?type=http&nocache=4
